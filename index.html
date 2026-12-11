@@ -179,8 +179,6 @@
   </footer>
 
   <script>
-    const AIRTABLE_TOKEN = 'patAljGLbreWlHUVA.f5816ce1d7b4e0de450f040b88df2e16a817fe82e966555006c02115f8256ffd';
-    const AIRTABLE_BASE  = 'app2Ho3VmHJhOW63x';
     const AIRTABLE_TABLE = 'Races';
 
     // ── Saved races (localStorage) ──────────────────────────────
@@ -441,29 +439,12 @@
       content.innerHTML = html;
     }
 
-    async function fetchAll(tableName) {
-      const base = `https://api.airtable.com/v0/${AIRTABLE_BASE}/${encodeURIComponent(tableName)}`;
-      const headers = { Authorization: `Bearer ${AIRTABLE_TOKEN}` };
-      let records = [], offset = null;
-      do {
-        const params = new URLSearchParams({ pageSize: '100' });
-        if (offset) params.set('offset', offset);
-        const res = await fetch(`${base}?${params}`, { headers });
-        if (!res.ok) throw new Error(`${tableName}: ${res.status}`);
-        const data = await res.json();
-        records = records.concat(data.records);
-        offset = data.offset || null;
-      } while (offset);
-      return records;
-    }
 
     async function init() {
       try {
-        const [disciplines, locations, races] = await Promise.all([
-          fetchAll('Disciplines'),
-          fetchAll('Locations'),
-          fetchAll('Races'),
-        ]);
+        const response = await fetch('calendar.json');
+        if (!response.ok) throw new Error('Не удалось загрузить календарь');
+        const { Disciplines: disciplines, Locations: locations, Races: races } = await response.json();
 
         disciplines.forEach(r => { disciplineMap[r.id] = r.fields['Discipline Name'] || ''; });
         locations.forEach(r => { locationMap[r.id] = r.fields['City'] || r.fields['Location Name'] || ''; });

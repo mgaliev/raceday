@@ -1,0 +1,26 @@
+name: Обновление календаря
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */6 * * *'
+permissions:
+  contents: write
+concurrency: calendar-export
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 .github/tools/export_calendar.py
+        env:
+          AIRTABLE_TOKEN_READ: ${{ secrets.AIRTABLE_TOKEN_READ }}
+      - name: Сохранить обновлённый календарь
+        run: |
+          git add calendar.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore: refresh race calendar'
+          git push origin HEAD:main

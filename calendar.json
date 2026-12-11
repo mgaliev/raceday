@@ -1,0 +1,2294 @@
+{
+  "Disciplines": [
+    {
+      "id": "rec2OY4gT15AWbc9x",
+      "fields": {
+        "Discipline Name": "Велогонка"
+      }
+    },
+    {
+      "id": "rec2U1EGh0bTnM9LC",
+      "fields": {
+        "Discipline Name": "Велокросс"
+      }
+    },
+    {
+      "id": "rec8MwHcHczXMrIQO",
+      "fields": {
+        "Discipline Name": "MTB XCM"
+      }
+    },
+    {
+      "id": "rec8l2nUiwOZQLS3D",
+      "fields": {
+        "Discipline Name": "Шоссе (кольцо)"
+      }
+    },
+    {
+      "id": "rec90VNtWJPy7KYbz",
+      "fields": {
+        "Discipline Name": "Шоссе (командная гонка)"
+      }
+    },
+    {
+      "id": "recAWulkGpZHM5Tvg",
+      "fields": {
+        "Discipline Name": "Шоссе (групповая)"
+      }
+    },
+    {
+      "id": "recCOmSSD5UzxulAJ",
+      "fields": {
+        "Discipline Name": "Многодневка / Шоссе"
+      }
+    },
+    {
+      "id": "recLBnRV6gERgV8cm",
+      "fields": {
+        "Discipline Name": "Шоссе / горная велогонка"
+      }
+    },
+    {
+      "id": "recLsCYX27IzFB6bQ",
+      "fields": {
+        "Discipline Name": "Шоссе"
+      }
+    },
+    {
+      "id": "recMa3AW84VB6q1q3",
+      "fields": {
+        "Discipline Name": "MTB Гонка в гору"
+      }
+    },
+    {
+      "id": "recMtM8HW3kSuYeyT",
+      "fields": {
+        "Discipline Name": "Критериум"
+      }
+    },
+    {
+      "id": "recOrGpTEr2wh75ob",
+      "fields": {
+        "Discipline Name": "MTB ночная гонка"
+      }
+    },
+    {
+      "id": "recVJvoFzEQ6cFWjL",
+      "fields": {
+        "Discipline Name": "Гревел (80/52 км)"
+      }
+    },
+    {
+      "id": "recZEnRzXXOjI6OCq",
+      "fields": {
+        "Discipline Name": "Велозаезд"
+      }
+    },
+    {
+      "id": "recaE0gXoYmTdmL2Z",
+      "fields": {
+        "Discipline Name": "Шоссе / Оффроуд"
+      }
+    },
+    {
+      "id": "recbb750Y1fiHDs3w",
+      "fields": {
+        "Discipline Name": "Шоссе / Гревел / MTB"
+      }
+    },
+    {
+      "id": "recf4nOlnQ9pdTbZr",
+      "fields": {
+        "Discipline Name": "Бревет / Шоссе (195/400 км)"
+      }
+    },
+    {
+      "id": "recgVqFXMeNHNdzsw",
+      "fields": {
+        "Discipline Name": "MTB"
+      }
+    },
+    {
+      "id": "recgfei3CRiq3zj0V",
+      "fields": {
+        "Discipline Name": "Бревет / Шоссе"
+      }
+    },
+    {
+      "id": "rechXq6lxQCSsT8G9",
+      "fields": {
+        "Discipline Name": "Байкпакинг (815 км)"
+      }
+    },
+    {
+      "id": "recnVhmvRV4Mt6zY1",
+      "fields": {
+        "Discipline Name": "Шоссе Гран Фондо"
+      }
+    },
+    {
+      "id": "recoVnfb5V3D090i0",
+      "fields": {
+        "Discipline Name": "Шоссе/Гревел"
+      }
+    },
+    {
+      "id": "recq9ihjwybqcbmo1",
+      "fields": {
+        "Discipline Name": "MTB XCO (юниоры)"
+      }
+    },
+    {
+      "id": "recsv8XXc8WXNElNe",
+      "fields": {
+        "Discipline Name": "Гран Фондо"
+      }
+    },
+    {
+      "id": "rect3XSITBuFoOhVN",
+      "fields": {
+        "Discipline Name": "Гревел (180/250 км)"
+      }
+    },
+    {
+      "id": "rect5DLiiyA8gUuHS",
+      "fields": {
+        "Discipline Name": "Велофлешмоб"
+      }
+    },
+    {
+      "id": "recufur7EEXICUxmD",
+      "fields": {
+        "Discipline Name": "MTB XCO"
+      }
+    },
+    {
+      "id": "recwcGFC8Hnf7ou4y",
+      "fields": {
+        "Discipline Name": "Гревел"
+      }
+    },
+    {
+      "id": "recwkU73S5uI8kLq0",
+      "fields": {
+        "Discipline Name": "Шоссе (раздельный старт)"
+      }
+    },
+    {
+      "id": "recxvaLSRs41I6ZVP",
+      "fields": {
+        "Discipline Name": "Многодневка MTB"
+      }
+    }
+  ],
+  "Locations": [
+    {
+      "id": "rec0B1ZCBNgC5Helu",
+      "fields": {
+        "Location Name": "Ленинградская область"
+      }
+    },
+    {
+      "id": "rec1ZU0E3TGCJb7pO",
+      "fields": {
+        "Location Name": "СПб и др. города"
+      }
+    },
+    {
+      "id": "rec1oc5n0xayN7FwH",
+      "fields": {
+        "Location Name": "Истра"
+      }
+    },
+    {
+      "id": "rec1vjfGeInIpDfej",
+      "fields": {
+        "Location Name": "Иннополис / Казань"
+      }
+    },
+    {
+      "id": "rec27MO9uvPIyhbaA",
+      "fields": {
+        "Location Name": "Садовое кольцо"
+      }
+    },
+    {
+      "id": "rec3pi1Tyru7vTdwA",
+      "fields": {
+        "Location Name": "Москва"
+      }
+    },
+    {
+      "id": "rec42g0w8w426ua1Y",
+      "fields": {
+        "Location Name": "д. Головино"
+      }
+    },
+    {
+      "id": "rec4kUYYgawxMr4m6",
+      "fields": {
+        "Location Name": "Ставропольский край"
+      }
+    },
+    {
+      "id": "rec4uDnBWm0rHnNMq",
+      "fields": {
+        "Location Name": "Краснотурьинск"
+      }
+    },
+    {
+      "id": "rec4y20taYXtUW1VQ",
+      "fields": {
+        "Location Name": "Кыштым"
+      }
+    },
+    {
+      "id": "rec65hxjJFoll1OaK",
+      "fields": {
+        "Location Name": "ОУСЦ «Планерная»"
+      }
+    },
+    {
+      "id": "rec6MLGEDIYkcfghw",
+      "fields": {
+        "Location Name": "Таруса"
+      }
+    },
+    {
+      "id": "rec75Z23RtdJKU22x",
+      "fields": {
+        "Location Name": "Владимирская обл."
+      }
+    },
+    {
+      "id": "rec7id1q1uS2nnD5O",
+      "fields": {
+        "Location Name": "Калининград"
+      }
+    },
+    {
+      "id": "rec946H2hov1vMhrf",
+      "fields": {
+        "Location Name": "Сочи"
+      }
+    },
+    {
+      "id": "recAKUaSmEkGORzDh",
+      "fields": {
+        "Location Name": "Артём"
+      }
+    },
+    {
+      "id": "recARCWk9m2uPNhbz",
+      "fields": {
+        "Location Name": "Доброград"
+      }
+    },
+    {
+      "id": "recARzOe85cTevYkD",
+      "fields": {
+        "City": "Москва",
+        "Location Name": "Парк Победы"
+      }
+    },
+    {
+      "id": "recBEpnYMT1ffPEKP",
+      "fields": {
+        "Location Name": "https://cyclocrossmoscow.cc/"
+      }
+    },
+    {
+      "id": "recBTufwNlHhD7Awi",
+      "fields": {
+        "Location Name": "Нац. парк «Смоленское поозерье»"
+      }
+    },
+    {
+      "id": "recBVig65wP4pfm1T",
+      "fields": {
+        "City": "Находка",
+        "Location Name": "Приморский край"
+      }
+    },
+    {
+      "id": "recCazVMD3JD2WktQ",
+      "fields": {
+        "Location Name": "д. Филино"
+      }
+    },
+    {
+      "id": "recDCswryOICrqYdX",
+      "fields": {
+        "Location Name": "Пермь"
+      }
+    },
+    {
+      "id": "recDSqaqeoJo7QdGc",
+      "fields": {
+        "Location Name": "Красноярск"
+      }
+    },
+    {
+      "id": "recF8FwFsxWZXrQDH",
+      "fields": {
+        "Location Name": "Озёрск"
+      }
+    },
+    {
+      "id": "recFVLL564e3fJBH4",
+      "fields": {
+        "Location Name": "Ильинское"
+      }
+    },
+    {
+      "id": "recFmUMyJNNA6BE8h",
+      "fields": {
+        "Location Name": "Тамбовская обл."
+      }
+    },
+    {
+      "id": "recG9BR9IovOpAMgf",
+      "fields": {
+        "Location Name": "Уфа"
+      }
+    },
+    {
+      "id": "recHI2cvur4MB9f1k",
+      "fields": {
+        "Location Name": "Волоколамск"
+      }
+    },
+    {
+      "id": "recHNtyBrTYnH4qnQ",
+      "fields": {
+        "Location Name": "Санкт-Петербург"
+      }
+    },
+    {
+      "id": "recIFpNQI9EkkiZz9",
+      "fields": {
+        "Location Name": "СОЛ «Меридиан»"
+      }
+    },
+    {
+      "id": "recJjmAJ7e7Sj6Xg1",
+      "fields": {
+        "Location Name": "Московская обл."
+      }
+    },
+    {
+      "id": "recKmFhMNqP2oof6k",
+      "fields": {
+        "Location Name": "Партизанск"
+      }
+    },
+    {
+      "id": "recLKylmskCJI5SwH",
+      "fields": {
+        "City": "Смоленск",
+        "Location Name": "Смоленск"
+      }
+    },
+    {
+      "id": "recLY3RXScFTLzuK5",
+      "fields": {
+        "City": "Владивосток",
+        "Location Name": "Владивосток"
+      }
+    },
+    {
+      "id": "recLtWMmkfgigQz2k",
+      "fields": {
+        "City": "Сириус",
+        "Location Name": "Сириус"
+      }
+    },
+    {
+      "id": "recMt1BnjAjscFMGS",
+      "fields": {
+        "Location Name": "Кыштым/Слюдорудник"
+      }
+    },
+    {
+      "id": "recOA71eXBTHTeTWA",
+      "fields": {
+        "Location Name": "Пенза"
+      }
+    },
+    {
+      "id": "recOLNWQ1QtyEV3By",
+      "fields": {
+        "City": "Слюдорудник",
+        "Location Name": "Слюдорудник"
+      }
+    },
+    {
+      "id": "recQMh8ZJ1r9i6fxm",
+      "fields": {
+        "City": "Вишневогорск",
+        "Location Name": "Вишневогорск"
+      }
+    },
+    {
+      "id": "recQSgLhvNqwNIbi8",
+      "fields": {
+        "Location Name": "Озеро Белё"
+      }
+    },
+    {
+      "id": "recQbiBRfUQMuyNIe",
+      "fields": {
+        "Location Name": "Красная Поляна"
+      }
+    },
+    {
+      "id": "recRZ6xl0wx5f6bVD",
+      "fields": {
+        "Location Name": "Верхняя Пышма"
+      }
+    },
+    {
+      "id": "recRhoQC5isvINrNN",
+      "fields": {
+        "Location Name": "Нижний Новгород"
+      }
+    },
+    {
+      "id": "recScA0g2hYfdL0KB",
+      "fields": {
+        "Location Name": "Клёново"
+      }
+    },
+    {
+      "id": "recSdvjYpvX3xzCbx",
+      "fields": {
+        "Location Name": "Хакасия"
+      }
+    },
+    {
+      "id": "recSglSISxnoWBLP6",
+      "fields": {
+        "Location Name": "Хабаровский край"
+      }
+    },
+    {
+      "id": "recTwLGgv9MiF4Aqt",
+      "fields": {
+        "Location Name": "Переславль-Залесский"
+      }
+    },
+    {
+      "id": "recWIhLKdF44hB4DC",
+      "fields": {
+        "Location Name": "Комсомольск-на-Амуре"
+      }
+    },
+    {
+      "id": "recWjZ7m8y37ZhvNr",
+      "fields": {
+        "Location Name": "Лисья Гора"
+      }
+    },
+    {
+      "id": "recX6FGBr1NJ78FsM",
+      "fields": {
+        "City": "Краснодар",
+        "Location Name": "Краснодарский край"
+      }
+    },
+    {
+      "id": "recY9bzaBFiD0ZlSn",
+      "fields": {
+        "Location Name": "Томилинский лесопарк"
+      }
+    },
+    {
+      "id": "recYP4t7vubQ2FzxU",
+      "fields": {
+        "Location Name": "Смоленская область"
+      }
+    },
+    {
+      "id": "recZT9kTiSyBSpBoP",
+      "fields": {
+        "Location Name": "СК «Альфа-Битца»"
+      }
+    },
+    {
+      "id": "recZexyhqxrbNPvYW",
+      "fields": {
+        "Location Name": "Нижний Тагил"
+      }
+    },
+    {
+      "id": "recbiob6zqylsS6UD",
+      "fields": {
+        "Location Name": "Крылатское"
+      }
+    },
+    {
+      "id": "recdMVHRmYaiRM8ve",
+      "fields": {
+        "Location Name": "Липецкая обл."
+      }
+    },
+    {
+      "id": "rece9SKnsVcySxkI9",
+      "fields": {
+        "Location Name": "лыжбаза Истина"
+      }
+    },
+    {
+      "id": "recgXgqOii08gZ0Rr",
+      "fields": {
+        "Location Name": "Мытищи"
+      }
+    },
+    {
+      "id": "recggpx3WKqtgz8sl",
+      "fields": {
+        "Location Name": "Емельяново — Красноярск"
+      }
+    },
+    {
+      "id": "reciinSexRMTwvG5v",
+      "fields": {
+        "Location Name": "Свердловская обл."
+      }
+    },
+    {
+      "id": "recjSOyhCTFu3xthl",
+      "fields": {
+        "Location Name": "Руза"
+      }
+    },
+    {
+      "id": "recjmrCo6qyUUlhjf",
+      "fields": {
+        "Location Name": "Саратовская обл."
+      }
+    },
+    {
+      "id": "recl5JI8d4jkBq1YJ",
+      "fields": {
+        "Location Name": "Красногорск"
+      }
+    },
+    {
+      "id": "recl6lzoLiaOAlfAn",
+      "fields": {
+        "Location Name": "Татарстан"
+      }
+    },
+    {
+      "id": "recmdyQpVcdR5zcwi",
+      "fields": {
+        "Location Name": "Курган"
+      }
+    },
+    {
+      "id": "recnX3kUnbTALRzVE",
+      "fields": {
+        "Location Name": "Подмосковье"
+      }
+    },
+    {
+      "id": "recnwQwvHoyYF6HmF",
+      "fields": {
+        "Location Name": "Уссурийск"
+      }
+    },
+    {
+      "id": "recotXx8tz3dTZ1XQ",
+      "fields": {
+        "Location Name": "Бородино"
+      }
+    },
+    {
+      "id": "recpQmEAbfk1UiC1F",
+      "fields": {
+        "Location Name": "Дзержинский карьер"
+      }
+    },
+    {
+      "id": "recpZywtmddcWJxXS",
+      "fields": {
+        "City": "Псебай",
+        "Location Name": "Псебай"
+      }
+    },
+    {
+      "id": "recpzvPA6WZFYyxDt",
+      "fields": {
+        "Location Name": "Лыткаринский карьер"
+      }
+    },
+    {
+      "id": "recqYRu55K7DdVsY2",
+      "fields": {
+        "Location Name": "Ярославская обл."
+      }
+    },
+    {
+      "id": "recr8OEAEF1mxdjd9",
+      "fields": {
+        "Location Name": "Новгородская область"
+      }
+    },
+    {
+      "id": "recrPK4YOzjgwsWxM",
+      "fields": {
+        "Location Name": "Тула + Дубна"
+      }
+    },
+    {
+      "id": "recscqZ2sBTFo6HO8",
+      "fields": {
+        "Location Name": "Ангарск"
+      }
+    },
+    {
+      "id": "rectbyYehPoo5P2x6",
+      "fields": {
+        "Location Name": "Казань"
+      }
+    },
+    {
+      "id": "recui24LONOX6wZqS",
+      "fields": {
+        "Location Name": "Калужская обл."
+      }
+    },
+    {
+      "id": "recwXuLJYThYKjl3t",
+      "fields": {
+        "City": "Челябинск",
+        "Location Name": "Челябинская обл."
+      }
+    },
+    {
+      "id": "recwchXJgvicptYDx",
+      "fields": {
+        "Location Name": "п. Белопесоцкий"
+      }
+    },
+    {
+      "id": "recywdGnZyMbOkxnM",
+      "fields": {
+        "Location Name": "Иркутск — оз. Байкал"
+      }
+    }
+  ],
+  "Races": [
+    {
+      "id": "rec0Mto4TKY8HbKiF",
+      "fields": {
+        "Race Name": "ГАБО веломарафон",
+        "Date": "6 июня",
+        "Discipline": [
+          "rec8MwHcHczXMrIQO"
+        ],
+        "Location": [
+          "recnX3kUnbTALRzVE"
+        ],
+        "Registration Link": "https://reg.place/events/2gabo-velomarathon-2026"
+      }
+    },
+    {
+      "id": "rec0Sk5OTqn8V7bHI",
+      "fields": {
+        "Race Name": "Gran Fondo Переславль",
+        "Date": "12 июля",
+        "Discipline": [
+          "recnVhmvRV4Mt6zY1"
+        ],
+        "Location": [
+          "recTwLGgv9MiF4Aqt",
+          "recqYRu55K7DdVsY2"
+        ],
+        "Registration Link": "https://www.granfondo.ru/"
+      }
+    },
+    {
+      "id": "rec0exeOGuyKlNkXW",
+      "fields": {
+        "Race Name": "Спортмарафонфест",
+        "Date": "13 июня",
+        "Discipline": [
+          "recwcGFC8Hnf7ou4y"
+        ],
+        "Location": [
+          "recui24LONOX6wZqS"
+        ],
+        "Registration Link": "https://myrace.info/events/1340"
+      }
+    },
+    {
+      "id": "rec0gJyKgfyY4IGP4",
+      "fields": {
+        "Race Name": "Шоссейно-кольцевые гонки. Кубок Казани",
+        "Date": "16–17 мая",
+        "Discipline": [
+          "rec8l2nUiwOZQLS3D"
+        ],
+        "Location": [
+          "rectbyYehPoo5P2x6",
+          "recl6lzoLiaOAlfAn"
+        ],
+        "Registration Link": "https://orgeo.ru/event/shosse2026"
+      }
+    },
+    {
+      "id": "rec1EQ5WkXnozvDg6",
+      "fields": {
+        "Race Name": "1-й этап Tri Niti Cup / Marzocchi Cup",
+        "Date": "24 мая",
+        "Discipline": [
+          "recufur7EEXICUxmD"
+        ],
+        "Location": [
+          "recl5JI8d4jkBq1YJ",
+          "recJjmAJ7e7Sj6Xg1"
+        ],
+        "Registration Link": "https://cup.marzocchi.ru/registratsiya/"
+      }
+    },
+    {
+      "id": "rec1qNup8htpKBjPx",
+      "fields": {
+        "Race Name": "CT Ромашково",
+        "Date": "24 мая",
+        "Discipline": [
+          "recgVqFXMeNHNdzsw"
+        ],
+        "Location": [
+          "recJjmAJ7e7Sj6Xg1"
+        ],
+        "Registration Link": "https://myrace.pro/checkout/start/1649"
+      }
+    },
+    {
+      "id": "rec27tz5GIqYraYs3",
+      "fields": {
+        "Race Name": "Мемориал Черновалюка",
+        "Date": "13 сентября",
+        "Discipline": [
+          "recwkU73S5uI8kLq0"
+        ],
+        "Location": [
+          "recHNtyBrTYnH4qnQ"
+        ],
+        "Registration Link": "https://sotka.one/chernovaluk"
+      }
+    },
+    {
+      "id": "rec2BFicXMY1u9knz",
+      "fields": {
+        "Race Name": "Orbea Junior Cup",
+        "Date": "7 июня",
+        "Discipline": [
+          "recq9ihjwybqcbmo1"
+        ],
+        "Location": [
+          "rec42g0w8w426ua1Y",
+          "recJjmAJ7e7Sj6Xg1"
+        ],
+        "Registration Link": "https://cup.marzocchi.ru/tournaments/tourns_6.html"
+      }
+    },
+    {
+      "id": "rec2nElFSULblWp0K",
+      "fields": {
+        "Race Name": "Рекорд Бартини (Черноголовка)",
+        "Date": "21 июня",
+        "Discipline": [
+          "recwkU73S5uI8kLq0"
+        ],
+        "Location": [
+          "recJjmAJ7e7Sj6Xg1"
+        ],
+        "Registration Link": "https://sotka.one/"
+      }
+    },
+    {
+      "id": "rec30tlLiudQharcs",
+      "fields": {
+        "Race Name": "Baikal Bikepacking Race",
+        "Date": "2–8 августа",
+        "Discipline": [
+          "rechXq6lxQCSsT8G9"
+        ],
+        "Location": [
+          "recywdGnZyMbOkxnM"
+        ],
+        "Registration Link": "https://baikalbikepackingrace.ru/"
+      }
+    },
+    {
+      "id": "rec646s4BkYRWBlHP",
+      "fields": {
+        "Race Name": "Веломарафон «Красспорт»",
+        "Date": "~6 июня",
+        "Discipline": [
+          "recoVnfb5V3D090i0"
+        ],
+        "Location": [
+          "recggpx3WKqtgz8sl"
+        ],
+        "Registration Link": "https://krasmarafon.ru/"
+      }
+    },
+    {
+      "id": "rec67SSXRf1eI7DIk",
+      "fields": {
+        "Race Name": "Ясное-Понятное",
+        "Date": "4 октября",
+        "Discipline": [
+          "rec2OY4gT15AWbc9x"
+        ],
+        "Location": [
+          "recAKUaSmEkGORzDh",
+          "recBVig65wP4pfm1T"
+        ],
+        "Registration Link": "https://orgeo.ru/event/50017"
+      }
+    },
+    {
+      "id": "rec6QmfdjzBIc0Xic",
+      "fields": {
+        "Race Name": "На взлёт! (Велокросс)",
+        "Date": "16 августа",
+        "Discipline": [
+          "rec2U1EGh0bTnM9LC"
+        ],
+        "Location": [
+          "recWIhLKdF44hB4DC",
+          "recSglSISxnoWBLP6"
+        ],
+        "Registration Link": "https://orgeo.ru/event/takeoff2026"
+      }
+    },
+    {
+      "id": "rec8Q03QpXxRyZkzI",
+      "fields": {
+        "Race Name": "Gran Fondo Руза",
+        "Date": "20 сентября",
+        "Discipline": [
+          "recnVhmvRV4Mt6zY1"
+        ],
+        "Location": [
+          "recjSOyhCTFu3xthl",
+          "recJjmAJ7e7Sj6Xg1"
+        ],
+        "Registration Link": "https://www.granfondo.ru/"
+      }
+    },
+    {
+      "id": "rec8ZFYGyISmA7GPC",
+      "fields": {
+        "Race Name": "Гонка в гору «Иовское плато Конжака»",
+        "Date": "21 июня",
+        "Discipline": [
+          "recMa3AW84VB6q1q3"
+        ],
+        "Location": [
+          "rec4uDnBWm0rHnNMq",
+          "reciinSexRMTwvG5v"
+        ],
+        "Registration Link": "https://orgeo.ru/event/50649"
+      }
+    },
+    {
+      "id": "rec8hwawpt7LNcnc5",
+      "fields": {
+        "Race Name": "Hard Bike Race",
+        "Date": "3 октября",
+        "Discipline": [
+          "recgVqFXMeNHNdzsw"
+        ],
+        "Location": [
+          "rec0B1ZCBNgC5Helu"
+        ]
+      }
+    },
+    {
+      "id": "rec8ohBmYDLXrvV61",
+      "fields": {
+        "Race Name": "Wilier Trophy Junior Cup",
+        "Date": "21 июня",
+        "Discipline": [
+          "recq9ihjwybqcbmo1"
+        ],
+        "Location": [
+          "rec65hxjJFoll1OaK",
+          "recJjmAJ7e7Sj6Xg1"
+        ],
+        "Registration Link": "https://cup.marzocchi.ru/tournaments/tourns_7.html"
+      }
+    },
+    {
+      "id": "recA9qUvK5P41XToq",
+      "fields": {
+        "Race Name": "Велодвиж «Бешеное Колесо» (2 этап)",
+        "Date": "1–30 апреля",
+        "Discipline": [
+          "recgVqFXMeNHNdzsw"
+        ],
+        "Location": [
+          "recLY3RXScFTLzuK5",
+          "recBVig65wP4pfm1T"
+        ],
+        "Registration Link": "https://orgeo.ru/event/madwheeldv262"
+      }
+    },
+    {
+      "id": "recAGaeRGXz1MYyPe",
+      "fields": {
+        "Race Name": "Веломарафон «Журавли» (Урал-марафон)",
+        "Date": "дата уточняется",
+        "Discipline": [
+          "recf4nOlnQ9pdTbZr"
+        ],
+        "Location": [
+          "recRZ6xl0wx5f6bVD",
+          "reciinSexRMTwvG5v"
+        ],
+        "Registration Link": "https://uralvelo.ru/"
+      }
+    },
+    {
+      "id": "recAsUHHIwnsRzwFg",
+      "fields": {
+        "Race Name": "Просторы Ветра (4)",
+        "Date": "29 августа",
+        "Discipline": [
+          "recZEnRzXXOjI6OCq"
+        ],
+        "Location": [
+          "recnwQwvHoyYF6HmF",
+          "recBVig65wP4pfm1T"
+        ],
+        "Registration Link": "https://orgeo.ru/event/46937"
+      }
+    },
+    {
+      "id": "recBYrsPgRzgZ7E3V",
+      "fields": {
+        "Race Name": "CT X-Land",
+        "Date": "1 ноября",
+        "Discipline": [
+          "recgVqFXMeNHNdzsw"
+        ],
+        "Location": [
+          "recJjmAJ7e7Sj6Xg1"
+        ],
+        "Registration Link": "https://myrace.pro/checkout/start/1654"
+      }
+    },
+    {
+      "id": "recBgyMHUGstgHOqO",
+      "fields": {
+        "Race Name": "Царь Грейдер",
+        "Date": "20 июня",
+        "Discipline": [
+          "rect3XSITBuFoOhVN"
+        ],
+        "Location": [
+          "recr8OEAEF1mxdjd9"
+        ],
+        "Registration Link": "https://myrace.info/events/1440"
+      }
+    },
+    {
+      "id": "recCAPRQJVJFbhf3d",
+      "fields": {
+        "Race Name": "3-й этап Tri Niti Cup",
+        "Date": "21 июня",
+        "Discipline": [
+          "recufur7EEXICUxmD"
+        ],
+        "Location": [
+          "recCazVMD3JD2WktQ",
+          "rec65hxjJFoll1OaK",
+          "recJjmAJ7e7Sj6Xg1"
+        ],
+        "Registration Link": "https://cup.marzocchi.ru/registratsiya/"
+      }
+    },
+    {
+      "id": "recCPG0uCDPaRmNIz",
+      "fields": {
+        "Race Name": "Shulz Gravel Weekend",
+        "Date": "11 июля",
+        "Discipline": [
+          "recwcGFC8Hnf7ou4y"
+        ],
+        "Location": [
+          "rec0B1ZCBNgC5Helu"
+        ]
+      }
+    },
+    {
+      "id": "recCk4FO5gHpakl22",
+      "fields": {
+        "Race Name": "Фестиваль велоспорта Нелюбина",
+        "Date": "29–31 мая",
+        "Discipline": [
+          "recLsCYX27IzFB6bQ"
+        ],
+        "Location": [
+          "recHNtyBrTYnH4qnQ"
+        ],
+        "Registration Link": "https://sotka.one/nelubin"
+      }
+    },
+    {
+      "id": "recD5olmhXxQkgHp0",
+      "fields": {
+        "Race Name": "ХСО «Кросс-Кантри Краснотурьинск»",
+        "Date": "20 июня",
+        "Discipline": [
+          "recufur7EEXICUxmD"
+        ],
+        "Location": [
+          "rec4uDnBWm0rHnNMq",
+          "reciinSexRMTwvG5v"
+        ],
+        "Registration Link": "https://orgeo.ru/event/50648"
+      }
+    },
+    {
+      "id": "recEvGb2eYXvt9HRe",
+      "fields": {
+        "Race Name": "Gran Fondo Серпухов",
+        "Date": "23 августа",
+        "Discipline": [
+          "recnVhmvRV4Mt6zY1"
+        ],
+        "Location": [
+          "recJjmAJ7e7Sj6Xg1"
+        ],
+        "Registration Link": "https://www.granfondo.ru/"
+      }
+    },
+    {
+      "id": "recFPGz8d354aauE0",
+      "fields": {
+        "Race Name": "Gran Fondo Волоколамск",
+        "Date": "31 мая",
+        "Discipline": [
+          "recnVhmvRV4Mt6zY1"
+        ],
+        "Location": [
+          "recHI2cvur4MB9f1k",
+          "recJjmAJ7e7Sj6Xg1"
+        ],
+        "Registration Link": "https://www.granfondo.ru/event/125963/"
+      }
+    },
+    {
+      "id": "recGvcJ1EJKPodRP9",
+      "fields": {
+        "Race Name": "Мичуринский веломарафон",
+        "Date": "13 июня",
+        "Discipline": [
+          "recwcGFC8Hnf7ou4y"
+        ],
+        "Location": [
+          "rec0B1ZCBNgC5Helu"
+        ],
+        "Registration Link": "https://reg.o-time.ru/race/26143"
+      }
+    },
+    {
+      "id": "recHT6OOwcJdXNGEL",
+      "fields": {
+        "Race Name": "Reverse Race",
+        "Date": "дата уточняется",
+        "Discipline": [
+          "recwcGFC8Hnf7ou4y"
+        ],
+        "Location": [
+          "rec0B1ZCBNgC5Helu"
+        ],
+        "Registration Link": "https://www.reverside.ru/"
+      }
+    },
+    {
+      "id": "recHsk9zrdqbNRoUi",
+      "fields": {
+        "Race Name": "Весенний марафон",
+        "Date": "3 мая",
+        "Discipline": [
+          "rec8MwHcHczXMrIQO"
+        ],
+        "Location": [
+          "rec4y20taYXtUW1VQ",
+          "recwXuLJYThYKjl3t"
+        ],
+        "Registration Link": "https://orgeo.ru/event/49584"
+      }
+    },
+    {
+      "id": "recIFKEv2rSHaXyVJ",
+      "fields": {
+        "Race Name": "Рекорд Бартини",
+        "Date": "12 июня",
+        "Discipline": [
+          "recwkU73S5uI8kLq0"
+        ],
+        "Location": [
+          "recHNtyBrTYnH4qnQ"
+        ],
+        "Registration Link": "https://sotka.one/"
+      }
+    },
+    {
+      "id": "recIZUFD8LlbpT0x4",
+      "fields": {
+        "Race Name": "Gravel instinct",
+        "Date": "18 июля",
+        "Discipline": [
+          "recwcGFC8Hnf7ou4y"
+        ],
+        "Location": [
+          "rec3pi1Tyru7vTdwA"
+        ]
+      }
+    },
+    {
+      "id": "recIny5vZwK2aevTF",
+      "fields": {
+        "Race Name": "Центральный Комитет IV - Другие перспективы",
+        "Date": "10 октября",
+        "Discipline": [
+          "rec2U1EGh0bTnM9LC"
+        ],
+        "Location": [
+          "recpQmEAbfk1UiC1F"
+        ],
+        "Registration Link": "https://cyclocrossmoscow.cc/"
+      }
+    },
+    {
+      "id": "recJ5qwcoM3B5b0Xk",
+      "fields": {
+        "Race Name": "Просторы Ветра (3)",
+        "Date": "25 июля",
+        "Discipline": [
+          "recZEnRzXXOjI6OCq"
+        ],
+        "Location": [
+          "recnwQwvHoyYF6HmF",
+          "recBVig65wP4pfm1T"
+        ],
+        "Registration Link": "https://orgeo.ru/event/46936"
+      }
+    },
+    {
+      "id": "recJ6pI1vqAolPMGz",
+      "fields": {
+        "Race Name": "GRVL Sotka",
+        "Date": "17 мая",
+        "Discipline": [
+          "recwcGFC8Hnf7ou4y"
+        ],
+        "Location": [
+          "recHNtyBrTYnH4qnQ"
+        ],
+        "Registration Link": "https://sotka.one/"
+      }
+    },
+    {
+      "id": "recJEcXNtDvZ0az73",
+      "fields": {
+        "Race Name": "Темерсо ВелоБАМ",
+        "Date": "22 августа",
+        "Discipline": [
+          "recgVqFXMeNHNdzsw"
+        ],
+        "Location": [
+          "recscqZ2sBTFo6HO8"
+        ],
+        "Registration Link": "https://alpmarathon.ru/"
+      }
+    },
+    {
+      "id": "recJOML7qcm3H5u31",
+      "fields": {
+        "Race Name": "Веломарафон SnowCherry",
+        "Date": "8 марта",
+        "Discipline": [
+          "rec8MwHcHczXMrIQO"
+        ],
+        "Location": [
+          "recQMh8ZJ1r9i6fxm",
+          "recwXuLJYThYKjl3t"
+        ],
+        "Registration Link": "https://adventure.probike.info/"
+      }
+    },
+    {
+      "id": "recJT6GSVAPoGEnXK",
+      "fields": {
+        "Race Name": "ГРАВИЙНОЕ КОЛЬЦО",
+        "Date": "13 сентября",
+        "Discipline": [
+          "recwcGFC8Hnf7ou4y"
+        ],
+        "Location": [
+          "recZexyhqxrbNPvYW",
+          "reciinSexRMTwvG5v"
+        ],
+        "Registration Link": "https://orgeo.ru/event/gravel_velo_tagil"
+      }
+    },
+    {
+      "id": "recKeCym9rYWT8x02",
+      "fields": {
+        "Race Name": "Sportmaster PRO Fest – МВМ веломарафон",
+        "Date": "4 июля",
+        "Discipline": [
+          "rec8MwHcHczXMrIQO"
+        ],
+        "Location": [
+          "recARCWk9m2uPNhbz",
+          "rec75Z23RtdJKU22x"
+        ],
+        "Registration Link": "https://smprofest.ru/"
+      }
+    },
+    {
+      "id": "recLjhlfrB7OHdlCS",
+      "fields": {
+        "Race Name": "Мангазея ТРИ ГОРЫ (весна)",
+        "Date": "9–11 мая",
+        "Discipline": [
+          "recLBnRV6gERgV8cm"
+        ],
+        "Location": [
+          "recQbiBRfUQMuyNIe",
+          "rec946H2hov1vMhrf"
+        ],
+        "Registration Link": "https://events.topliga.ru/event/3mountains26/"
+      }
+    },
+    {
+      "id": "recM9F02mhh8hxFb5",
+      "fields": {
+        "Race Name": "CT Битца",
+        "Date": "12 июля",
+        "Discipline": [
+          "recgVqFXMeNHNdzsw"
+        ],
+        "Location": [
+          "rec3pi1Tyru7vTdwA"
+        ],
+        "Registration Link": "https://myrace.pro/checkout/start/1651"
+      }
+    },
+    {
+      "id": "recM9rsDAB5ll3J2a",
+      "fields": {
+        "Race Name": "Сириус Автодром",
+        "Date": "3–5 апреля",
+        "Discipline": [
+          "recLsCYX27IzFB6bQ"
+        ],
+        "Location": [
+          "recLtWMmkfgigQz2k",
+          "recX6FGBr1NJ78FsM"
+        ],
+        "Registration Link": "https://events.topliga.ru/event/SiriusAutodrom2026/"
+      }
+    },
+    {
+      "id": "recMts6I3PydbcYLv",
+      "fields": {
+        "Race Name": "Giro D'Ingria",
+        "Date": "6–7 июня",
+        "Discipline": [
+          "rec90VNtWJPy7KYbz"
+        ],
+        "Location": [
+          "recHNtyBrTYnH4qnQ"
+        ],
+        "Registration Link": "https://cyclingrace.ru/"
+      }
+    },
+    {
+      "id": "recN1nkZE2phSGwEx",
+      "fields": {
+        "Race Name": "Просторы Ветра (1)",
+        "Date": "23 мая",
+        "Discipline": [
+          "recZEnRzXXOjI6OCq"
+        ],
+        "Location": [
+          "recnwQwvHoyYF6HmF",
+          "recBVig65wP4pfm1T"
+        ],
+        "Registration Link": "https://orgeo.ru/event/46934"
+      }
+    },
+    {
+      "id": "recNDczOexn1FQ8YH",
+      "fields": {
+        "Race Name": "ZDEBL Gravel",
+        "Date": "7 июня",
+        "Discipline": [
+          "recwcGFC8Hnf7ou4y"
+        ],
+        "Location": [
+          "rec0B1ZCBNgC5Helu"
+        ]
+      }
+    },
+    {
+      "id": "recT8L15pYtB8vae7",
+      "fields": {
+        "Race Name": "Tour de Tatarstan",
+        "Date": "дата уточняется",
+        "Discipline": [
+          "recLsCYX27IzFB6bQ"
+        ],
+        "Location": [
+          "recl6lzoLiaOAlfAn"
+        ],
+        "Registration Link": "https://timerman.org/"
+      }
+    },
+    {
+      "id": "recTT52lCC0KyXcbM",
+      "fields": {
+        "Race Name": "ХСО «Муравейник»",
+        "Date": "23 мая",
+        "Discipline": [
+          "recufur7EEXICUxmD"
+        ],
+        "Location": [
+          "recF8FwFsxWZXrQDH",
+          "recwXuLJYThYKjl3t"
+        ],
+        "Registration Link": "https://orgeo.ru/event/49553"
+      }
+    },
+    {
+      "id": "recTUvtLPPgrmMy9L",
+      "fields": {
+        "Race Name": "Яхромский веломарафон",
+        "Date": "16 августа",
+        "Discipline": [
+          "rec8MwHcHczXMrIQO"
+        ],
+        "Location": [
+          "recFVLL564e3fJBH4",
+          "recJjmAJ7e7Sj6Xg1"
+        ],
+        "Registration Link": "https://reg.place/events/5yakhromskiy-velomarathon-2026"
+      }
+    },
+    {
+      "id": "recTby0Fh2LO156By",
+      "fields": {
+        "Race Name": "6 колец Перми",
+        "Date": "16 августа",
+        "Discipline": [
+          "recwcGFC8Hnf7ou4y"
+        ],
+        "Location": [
+          "recDCswryOICrqYdX"
+        ]
+      }
+    },
+    {
+      "id": "recTmikU59YNEiugw",
+      "fields": {
+        "Race Name": "Суточная велогонка",
+        "Date": "25–26 июня",
+        "Discipline": [
+          "recLsCYX27IzFB6bQ"
+        ],
+        "Location": [
+          "recDSqaqeoJo7QdGc"
+        ],
+        "Registration Link": "https://race.triatleta.ru/24h"
+      }
+    },
+    {
+      "id": "recUBPbcYFC4MoqDo",
+      "fields": {
+        "Race Name": "Меловые горы России",
+        "Date": "9–11 мая",
+        "Discipline": [
+          "recgVqFXMeNHNdzsw"
+        ],
+        "Location": [
+          "recjmrCo6qyUUlhjf"
+        ],
+        "Registration Link": "https://myrace.info/events/1015"
+      }
+    },
+    {
+      "id": "recV0jV93lZ5ymDfS",
+      "fields": {
+        "Race Name": "Просторы Ветра (2)",
+        "Date": "27 июня",
+        "Discipline": [
+          "recZEnRzXXOjI6OCq"
+        ],
+        "Location": [
+          "recnwQwvHoyYF6HmF",
+          "recBVig65wP4pfm1T"
+        ],
+        "Registration Link": "https://orgeo.ru/event/46935"
+      }
+    },
+    {
+      "id": "recVRaZr0SNLcWd4d",
+      "fields": {
+        "Race Name": "Smolensk Energy Cross Cup #3",
+        "Date": "23 февраля",
+        "Discipline": [
+          "rec2U1EGh0bTnM9LC"
+        ],
+        "Location": [
+          "recLKylmskCJI5SwH"
+        ],
+        "Registration Link": "https://vk.com/unostrossii"
+      }
+    },
+    {
+      "id": "recVRyQzy5ToCIGmL",
+      "fields": {
+        "Race Name": "Fury Road",
+        "Date": "18 августа",
+        "Discipline": [
+          "recwcGFC8Hnf7ou4y"
+        ],
+        "Location": [
+          "rec0B1ZCBNgC5Helu"
+        ],
+        "Registration Link": "https://furyroad.ru/"
+      }
+    },
+    {
+      "id": "recWGfT4YnUaUygEg",
+      "fields": {
+        "Race Name": "BMC Junior Race",
+        "Date": "13 сентября",
+        "Discipline": [
+          "recq9ihjwybqcbmo1"
+        ],
+        "Location": [
+          "recYP4t7vubQ2FzxU"
+        ],
+        "Registration Link": "https://cup.marzocchi.ru/tournaments/tourns_9.html"
+      }
+    },
+    {
+      "id": "recXsDmUvvn91JdIA",
+      "fields": {
+        "Race Name": "Центральный Комитет IV - В гости к Лоренцо",
+        "Date": "6 июня",
+        "Discipline": [
+          "rec2U1EGh0bTnM9LC"
+        ],
+        "Location": [
+          "recgXgqOii08gZ0Rr"
+        ],
+        "Registration Link": "https://cyclocrossmoscow.cc/"
+      }
+    },
+    {
+      "id": "recZGPOchzK930HXk",
+      "fields": {
+        "Race Name": "Ardor gravel race",
+        "Date": "25 июля",
+        "Discipline": [
+          "recwcGFC8Hnf7ou4y"
+        ],
+        "Location": [
+          "rec0B1ZCBNgC5Helu"
+        ],
+        "Registration Link": "https://physicalplace.ru/ardorgravelrace"
+      }
+    },
+    {
+      "id": "recahIhwgJNmVSeAm",
+      "fields": {
+        "Race Name": "Gran Fondo Бородино",
+        "Date": "21 июня",
+        "Discipline": [
+          "recnVhmvRV4Mt6zY1"
+        ],
+        "Location": [
+          "recotXx8tz3dTZ1XQ",
+          "recJjmAJ7e7Sj6Xg1"
+        ],
+        "Registration Link": "https://www.granfondo.ru/"
+      }
+    },
+    {
+      "id": "recb76RLkZDtiKipw",
+      "fields": {
+        "Race Name": "ВелоСветлячки 2026",
+        "Date": "28 марта",
+        "Discipline": [
+          "rect5DLiiyA8gUuHS"
+        ],
+        "Location": [
+          "recARzOe85cTevYkD",
+          "recLY3RXScFTLzuK5"
+        ],
+        "Registration Link": "https://orgeo.ru/event/velolightvdk26"
+      }
+    },
+    {
+      "id": "recbA46DsuawAcspk",
+      "fields": {
+        "Race Name": "ЧР по гревелу",
+        "Date": "12 июля",
+        "Discipline": [
+          "recwcGFC8Hnf7ou4y"
+        ],
+        "Location": [
+          "reciinSexRMTwvG5v"
+        ]
+      }
+    },
+    {
+      "id": "recccVDc3yjLlm360",
+      "fields": {
+        "Race Name": "2-й этап Tri Niti Cup",
+        "Date": "7 июня",
+        "Discipline": [
+          "recufur7EEXICUxmD"
+        ],
+        "Location": [
+          "rec42g0w8w426ua1Y",
+          "rece9SKnsVcySxkI9",
+          "rec1oc5n0xayN7FwH"
+        ],
+        "Registration Link": "https://cup.marzocchi.ru/registratsiya/"
+      }
+    },
+    {
+      "id": "recceUnbrWfUdc1LR",
+      "fields": {
+        "Race Name": "4-й этап Tri Niti Cup / BMC Race",
+        "Date": "13 сентября",
+        "Discipline": [
+          "recufur7EEXICUxmD"
+        ],
+        "Location": [
+          "recBTufwNlHhD7Awi"
+        ],
+        "Registration Link": "https://cup.marzocchi.ru/registratsiya/"
+      }
+    },
+    {
+      "id": "reccogxfu0E9beyMM",
+      "fields": {
+        "Race Name": "День города (критериум)",
+        "Date": "24 мая",
+        "Discipline": [
+          "recMtM8HW3kSuYeyT"
+        ],
+        "Location": [
+          "recHNtyBrTYnH4qnQ"
+        ],
+        "Registration Link": "https://sotka.one/"
+      }
+    },
+    {
+      "id": "recdQ09zrpW1RYx8e",
+      "fields": {
+        "Race Name": "Чемпионат России по шоссейному велоспорту",
+        "Date": "25–29 июня",
+        "Discipline": [
+          "recLsCYX27IzFB6bQ"
+        ],
+        "Location": [
+          "rec1vjfGeInIpDfej"
+        ],
+        "Registration Link": "https://sport-teams.ru/calendar/chempionat-rossii-po-shossejnomu-velosportu-rossiya-kazan"
+      }
+    },
+    {
+      "id": "receT2MGCmMaWTSyR",
+      "fields": {
+        "Race Name": "Золото Ладоги",
+        "Date": "24–30 мая",
+        "Discipline": [
+          "recLsCYX27IzFB6bQ"
+        ],
+        "Location": [
+          "recHNtyBrTYnH4qnQ"
+        ],
+        "Registration Link": "https://goldofladoga.ru/"
+      }
+    },
+    {
+      "id": "recedS1zQreOjM3EW",
+      "fields": {
+        "Race Name": "Легенды Тургояка",
+        "Date": "19 июля",
+        "Discipline": [
+          "recgVqFXMeNHNdzsw"
+        ],
+        "Location": [
+          "recwXuLJYThYKjl3t"
+        ],
+        "Registration Link": "https://turgoyak-sport.ru/events/"
+      }
+    },
+    {
+      "id": "recf1trFuwjQVw2Wu",
+      "fields": {
+        "Race Name": "Gran Fondo Uptrip. Март 2026",
+        "Date": "1–31 марта",
+        "Discipline": [
+          "recsv8XXc8WXNElNe"
+        ],
+        "Location": [
+          "recLY3RXScFTLzuK5",
+          "recBVig65wP4pfm1T"
+        ],
+        "Registration Link": "https://orgeo.ru/event/gfu_march26"
+      }
+    },
+    {
+      "id": "recfDzGZuXvaAXl4o",
+      "fields": {
+        "Race Name": "Большой марафон",
+        "Date": "24 мая",
+        "Discipline": [
+          "rec8MwHcHczXMrIQO"
+        ],
+        "Location": [
+          "rec4y20taYXtUW1VQ",
+          "recwXuLJYThYKjl3t"
+        ],
+        "Registration Link": "https://orgeo.ru/event/49572"
+      }
+    },
+    {
+      "id": "recfVasLt9p5jJ9rZ",
+      "fields": {
+        "Race Name": "Зимний фан-марафон",
+        "Date": "15 февраля",
+        "Discipline": [
+          "rec8MwHcHczXMrIQO"
+        ],
+        "Location": [
+          "recOLNWQ1QtyEV3By",
+          "recwXuLJYThYKjl3t"
+        ],
+        "Registration Link": "https://vk.com/velo_sluda"
+      }
+    },
+    {
+      "id": "recfzSGdSH65zZsFJ",
+      "fields": {
+        "Race Name": "Веломарафон «Янтарный» 1200 км (бревет)",
+        "Date": "16–20 июля",
+        "Discipline": [
+          "recgfei3CRiq3zj0V"
+        ],
+        "Location": [
+          "rec7id1q1uS2nnD5O"
+        ],
+        "Registration Link": "https://orgeo.ru/event/51077"
+      }
+    },
+    {
+      "id": "recg23B8ffzPkmjNk",
+      "fields": {
+        "Race Name": "Велогонка опавших листьев",
+        "Date": "27 сентября",
+        "Discipline": [
+          "recgVqFXMeNHNdzsw"
+        ],
+        "Location": [
+          "recwXuLJYThYKjl3t"
+        ]
+      }
+    },
+    {
+      "id": "recgFqS50wZF1qTJD",
+      "fields": {
+        "Race Name": "Центральный Комитет IV - Самый большой набор",
+        "Date": "3 мая",
+        "Discipline": [
+          "rec2U1EGh0bTnM9LC"
+        ],
+        "Location": [
+          "recWjZ7m8y37ZhvNr"
+        ],
+        "Registration Link": "https://cyclocrossmoscow.cc/"
+      }
+    },
+    {
+      "id": "rech4f4wZ1NypSBja",
+      "fields": {
+        "Race Name": "Пять колец Москвы",
+        "Date": "дата уточняется",
+        "Discipline": [
+          "recCOmSSD5UzxulAJ"
+        ],
+        "Location": [
+          "rec3pi1Tyru7vTdwA"
+        ],
+        "Registration Link": "https://fvsr.ru/highway/calendar"
+      }
+    },
+    {
+      "id": "rechS43UX9WJE5la8",
+      "fields": {
+        "Race Name": "Ступинский веломарафон",
+        "Date": "26 июля",
+        "Discipline": [
+          "rec8MwHcHczXMrIQO"
+        ],
+        "Location": [
+          "recwchXJgvicptYDx",
+          "recJjmAJ7e7Sj6Xg1"
+        ],
+        "Registration Link": "https://reg.place/events/4stupinskiy-velomarathon-2026"
+      }
+    },
+    {
+      "id": "rechkIgK9JpnsCPHu",
+      "fields": {
+        "Race Name": "Всероссийские соревнования по велокроссу",
+        "Date": "14–17 февраля",
+        "Discipline": [
+          "rec2U1EGh0bTnM9LC"
+        ],
+        "Location": [
+          "recpZywtmddcWJxXS",
+          "recX6FGBr1NJ78FsM"
+        ],
+        "Registration Link": "https://fvsr.ru/professionals/calendar"
+      }
+    },
+    {
+      "id": "rechtPJitl9usEKb4",
+      "fields": {
+        "Race Name": "Велогонка «Садовое кольцо»",
+        "Date": "24 мая",
+        "Discipline": [
+          "recAWulkGpZHM5Tvg"
+        ],
+        "Location": [
+          "rec3pi1Tyru7vTdwA",
+          "rec27MO9uvPIyhbaA"
+        ],
+        "Registration Link": "https://cyclingrace.ru/sadovoe-kolco-23-maya"
+      }
+    },
+    {
+      "id": "reciGEWxHutzAIhaI",
+      "fields": {
+        "Race Name": "GRAVELCYCLIST",
+        "Date": "30 августа",
+        "Discipline": [
+          "recwcGFC8Hnf7ou4y"
+        ],
+        "Location": [
+          "rec3pi1Tyru7vTdwA"
+        ]
+      }
+    },
+    {
+      "id": "recj3sD75ZMl6QMnt",
+      "fields": {
+        "Race Name": "Tarusa Gravel Race",
+        "Date": "дата уточняется",
+        "Discipline": [
+          "recVJvoFzEQ6cFWjL"
+        ],
+        "Location": [
+          "rec6MLGEDIYkcfghw",
+          "recui24LONOX6wZqS"
+        ],
+        "Registration Link": "https://reg.place/events/tarusa-gravel-race"
+      }
+    },
+    {
+      "id": "recjvhKytXAasLik2",
+      "fields": {
+        "Race Name": "Вечернее Садовое Кольцо",
+        "Date": "1 августа",
+        "Discipline": [
+          "recLsCYX27IzFB6bQ"
+        ],
+        "Location": [
+          "rec3pi1Tyru7vTdwA"
+        ],
+        "Registration Link": "https://cyclingrace.ru/sadovoe-kolco-1-avgusta"
+      }
+    },
+    {
+      "id": "reckEJDuz5RZHLmpB",
+      "fields": {
+        "Race Name": "Velokult / Тур де Кленово",
+        "Date": "весь сезон",
+        "Discipline": [
+          "recbb750Y1fiHDs3w"
+        ],
+        "Location": [
+          "recScA0g2hYfdL0KB",
+          "recnX3kUnbTALRzVE"
+        ],
+        "Registration Link": "http://tourdeklenovo.ru/"
+      }
+    },
+    {
+      "id": "reckSyuFiVaeFj89Q",
+      "fields": {
+        "Race Name": "Dark Race",
+        "Date": "25 апреля",
+        "Discipline": [
+          "recOrGpTEr2wh75ob"
+        ],
+        "Location": [
+          "recmdyQpVcdR5zcwi"
+        ],
+        "Registration Link": "https://orgeo.ru/event/dark_race"
+      }
+    },
+    {
+      "id": "reckamsaW0hvbVzWP",
+      "fields": {
+        "Race Name": "Всероссийские соревнования по велокроссу",
+        "Date": "28 февраля — 3 марта",
+        "Discipline": [
+          "rec2U1EGh0bTnM9LC"
+        ],
+        "Location": [
+          "recpZywtmddcWJxXS",
+          "recX6FGBr1NJ78FsM"
+        ],
+        "Registration Link": "https://fvsr.ru/professionals/calendar"
+      }
+    },
+    {
+      "id": "reclCUGbEwuejJsXp",
+      "fields": {
+        "Race Name": "Георгиевский Критериум",
+        "Date": "8 августа",
+        "Discipline": [
+          "recMtM8HW3kSuYeyT"
+        ],
+        "Location": [
+          "rec4kUYYgawxMr4m6"
+        ],
+        "Registration Link": "https://reg.russiarunning.com/event/GeorgievskiyKriteriumKAVKAZRUN2026"
+      }
+    },
+    {
+      "id": "reclX8rUMAsxshzZX",
+      "fields": {
+        "Race Name": "Проспект",
+        "Date": "31 мая",
+        "Discipline": [
+          "recLsCYX27IzFB6bQ"
+        ],
+        "Location": [
+          "recG9BR9IovOpAMgf"
+        ]
+      }
+    },
+    {
+      "id": "reclyAncTUZdopW6s",
+      "fields": {
+        "Race Name": "День города (разделка)",
+        "Date": "23 мая",
+        "Discipline": [
+          "recwkU73S5uI8kLq0"
+        ],
+        "Location": [
+          "recHNtyBrTYnH4qnQ"
+        ],
+        "Registration Link": "https://sotka.one/"
+      }
+    },
+    {
+      "id": "recn18nSgFJtL9ak1",
+      "fields": {
+        "Race Name": "Marzocchi Junior Cup",
+        "Date": "24 мая",
+        "Discipline": [
+          "recq9ihjwybqcbmo1"
+        ],
+        "Location": [
+          "recl5JI8d4jkBq1YJ",
+          "recJjmAJ7e7Sj6Xg1"
+        ],
+        "Registration Link": "https://cup.marzocchi.ru/tournaments/tourns_5.html"
+      }
+    },
+    {
+      "id": "recnMkFU6l0WmtTDp",
+      "fields": {
+        "Race Name": "CT Лосиный остров",
+        "Date": "16 августа",
+        "Discipline": [
+          "recgVqFXMeNHNdzsw"
+        ],
+        "Location": [
+          "rec3pi1Tyru7vTdwA"
+        ],
+        "Registration Link": "https://myrace.pro/checkout/start/1652"
+      }
+    },
+    {
+      "id": "recoSNImm3exwrDR7",
+      "fields": {
+        "Race Name": "Веломарафон «Каменское сердце»",
+        "Date": "11–12 июля",
+        "Discipline": [
+          "recgVqFXMeNHNdzsw"
+        ],
+        "Location": [
+          "recwXuLJYThYKjl3t"
+        ]
+      }
+    },
+    {
+      "id": "recoiGwrzfrEc38Ca",
+      "fields": {
+        "Race Name": "Северная столица",
+        "Date": "дата уточняется",
+        "Discipline": [
+          "recLsCYX27IzFB6bQ"
+        ],
+        "Location": [
+          "recHNtyBrTYnH4qnQ"
+        ],
+        "Registration Link": "https://cyclingrace.ru/severnaya-stolica"
+      }
+    },
+    {
+      "id": "recqAWWH2tiC0hXGr",
+      "fields": {
+        "Race Name": "Чемпионат Смоленской области",
+        "Date": "5 апреля",
+        "Discipline": [
+          "recwcGFC8Hnf7ou4y"
+        ],
+        "Location": [
+          "recLKylmskCJI5SwH"
+        ],
+        "Registration Link": "https://vk.com/unostrossii"
+      }
+    },
+    {
+      "id": "recqNRuDkYgd7INtz",
+      "fields": {
+        "Race Name": "Gran Fondo Тула + Дубна",
+        "Date": "25–26 июля",
+        "Discipline": [
+          "recnVhmvRV4Mt6zY1"
+        ],
+        "Location": [
+          "recrPK4YOzjgwsWxM"
+        ],
+        "Registration Link": "https://www.granfondo.ru/"
+      }
+    },
+    {
+      "id": "recqVWrheDCYnLhh7",
+      "fields": {
+        "Race Name": "День Победы",
+        "Date": "9 мая",
+        "Discipline": [
+          "recLsCYX27IzFB6bQ"
+        ],
+        "Location": [
+          "recHNtyBrTYnH4qnQ"
+        ],
+        "Registration Link": "http://sotka.one/pobeda"
+      }
+    },
+    {
+      "id": "recquKwG13aJGniYN",
+      "fields": {
+        "Race Name": "La Strada (серия)",
+        "Date": "дата уточняется",
+        "Discipline": [
+          "recaE0gXoYmTdmL2Z"
+        ],
+        "Location": [
+          "rec1ZU0E3TGCJb7pO"
+        ],
+        "Registration Link": "https://stradarace.ru/"
+      }
+    },
+    {
+      "id": "recrWjSdfd5gH9f3h",
+      "fields": {
+        "Race Name": "Центральный Комитет IV - Карьерные перспективы",
+        "Date": "4 апреля",
+        "Discipline": [
+          "rec2U1EGh0bTnM9LC"
+        ],
+        "Location": [
+          "recpzvPA6WZFYyxDt"
+        ],
+        "Registration Link": "https://cyclocrossmoscow.cc/"
+      }
+    },
+    {
+      "id": "recrXJ8XEGjyZheJ9",
+      "fields": {
+        "Race Name": "Велогонка «Крылатские холмы»",
+        "Date": "23 мая",
+        "Discipline": [
+          "recwkU73S5uI8kLq0"
+        ],
+        "Location": [
+          "recbiob6zqylsS6UD",
+          "rec3pi1Tyru7vTdwA"
+        ],
+        "Registration Link": "https://cyclingrace.ru/krylatskie-holmy-23-maya"
+      }
+    },
+    {
+      "id": "recrafru7RgHVHHsn",
+      "fields": {
+        "Race Name": "Просторы Ветра (5)",
+        "Date": "26 сентября",
+        "Discipline": [
+          "recZEnRzXXOjI6OCq"
+        ],
+        "Location": [
+          "recnwQwvHoyYF6HmF",
+          "recBVig65wP4pfm1T"
+        ],
+        "Registration Link": "https://orgeo.ru/event/46938"
+      }
+    },
+    {
+      "id": "rect4sOkG8skoy0Dc",
+      "fields": {
+        "Race Name": "CT Бутово",
+        "Date": "21 июня",
+        "Discipline": [
+          "recgVqFXMeNHNdzsw"
+        ],
+        "Location": [
+          "rec3pi1Tyru7vTdwA"
+        ],
+        "Registration Link": "https://myrace.pro/checkout/start/1650"
+      }
+    },
+    {
+      "id": "rectdKTeI4GNjWyjc",
+      "fields": {
+        "Race Name": "Кубок Слюдорудника (гонка в гору + XCO + XCM)",
+        "Date": "1–3 мая",
+        "Discipline": [
+          "recgVqFXMeNHNdzsw"
+        ],
+        "Location": [
+          "recMt1BnjAjscFMGS",
+          "recwXuLJYThYKjl3t"
+        ],
+        "Registration Link": "https://orgeo.ru/event/49574"
+      }
+    },
+    {
+      "id": "rectzApX16buY0Sdt",
+      "fields": {
+        "Race Name": "Гревел-гонка Липецк",
+        "Date": "6 июня",
+        "Discipline": [
+          "recwcGFC8Hnf7ou4y"
+        ],
+        "Location": [
+          "recdMVHRmYaiRM8ve"
+        ]
+      }
+    },
+    {
+      "id": "recu02rQ2f5ssDem4",
+      "fields": {
+        "Race Name": "Кольцо Чандалаза",
+        "Date": "12–13 сентября",
+        "Discipline": [
+          "recgVqFXMeNHNdzsw"
+        ],
+        "Location": [
+          "recKmFhMNqP2oof6k",
+          "recBVig65wP4pfm1T"
+        ],
+        "Registration Link": "https://orgeo.ru/event/46982"
+      }
+    },
+    {
+      "id": "recu3aC6oDN6aWDyZ",
+      "fields": {
+        "Race Name": "5 дней ветра",
+        "Date": "7–12 июня",
+        "Discipline": [
+          "recxvaLSRs41I6ZVP"
+        ],
+        "Location": [
+          "recQSgLhvNqwNIbi8",
+          "recSdvjYpvX3xzCbx"
+        ],
+        "Registration Link": "https://ilovesupersport.ru/blog/kalendar-velogonok-2026"
+      }
+    },
+    {
+      "id": "recvlhXZXJVyWtftQ",
+      "fields": {
+        "Race Name": "Велодвиж «Бешеное Колесо» (1 этап)",
+        "Date": "1–31 марта",
+        "Discipline": [
+          "recgVqFXMeNHNdzsw"
+        ],
+        "Location": [
+          "recLY3RXScFTLzuK5",
+          "recBVig65wP4pfm1T"
+        ],
+        "Registration Link": "https://orgeo.ru/event/madwheeldv261"
+      }
+    },
+    {
+      "id": "recwZ7x84PZniQbJy",
+      "fields": {
+        "Race Name": "Марафон Победы",
+        "Date": "2 мая",
+        "Discipline": [
+          "recgVqFXMeNHNdzsw"
+        ],
+        "Location": [
+          "recKmFhMNqP2oof6k",
+          "recBVig65wP4pfm1T"
+        ],
+        "Registration Link": "https://orgeo.ru/event/45856"
+      }
+    },
+    {
+      "id": "recxbgRquBEFOp5TA",
+      "fields": {
+        "Race Name": "Первый этап МВМ",
+        "Date": "25 апреля",
+        "Discipline": [
+          "rec8MwHcHczXMrIQO"
+        ],
+        "Location": [
+          "recZT9kTiSyBSpBoP",
+          "rec3pi1Tyru7vTdwA"
+        ],
+        "Registration Link": "https://reg.place/events/1perviy-etap-mvm-2026"
+      }
+    },
+    {
+      "id": "recxfF4B1G9zx7Gdm",
+      "fields": {
+        "Race Name": "CT Измайлово",
+        "Date": "27 сентября",
+        "Discipline": [
+          "recgVqFXMeNHNdzsw"
+        ],
+        "Location": [
+          "rec3pi1Tyru7vTdwA"
+        ],
+        "Registration Link": "https://myrace.pro/checkout/start/1653"
+      }
+    },
+    {
+      "id": "recyBOQl2mWJfR6bv",
+      "fields": {
+        "Race Name": "Старый Калужский Тракт 2026",
+        "Date": "29 августа",
+        "Discipline": [
+          "recwcGFC8Hnf7ou4y"
+        ],
+        "Location": [
+          "rec6MLGEDIYkcfghw"
+        ],
+        "Registration Link": "https://myrace.info/events/1754"
+      }
+    },
+    {
+      "id": "recyJQxGTOy3U3pHR",
+      "fields": {
+        "Race Name": "Московский веломарафон",
+        "Date": "13 сентября",
+        "Discipline": [
+          "rec8MwHcHczXMrIQO"
+        ],
+        "Location": [
+          "recZT9kTiSyBSpBoP",
+          "rec3pi1Tyru7vTdwA"
+        ],
+        "Registration Link": "https://reg.place/events/6moscow-velomarathon-2026"
+      }
+    },
+    {
+      "id": "recyMB6mi5qY9jB3k",
+      "fields": {
+        "Race Name": "Покрова",
+        "Date": "1 августа",
+        "Discipline": [
+          "recwcGFC8Hnf7ou4y"
+        ],
+        "Location": [
+          "rec75Z23RtdJKU22x"
+        ],
+        "Registration Link": "https://pokrovarace.ru/"
+      }
+    },
+    {
+      "id": "recyYmNKDk2zPRm41",
+      "fields": {
+        "Race Name": "Томилинский веломарафон",
+        "Date": "4 октября",
+        "Discipline": [
+          "rec8MwHcHczXMrIQO"
+        ],
+        "Location": [
+          "recY9bzaBFiD0ZlSn",
+          "recJjmAJ7e7Sj6Xg1"
+        ],
+        "Registration Link": "https://reg.place/events/7tomilinskiy-velomarathon-2026"
+      }
+    },
+    {
+      "id": "recz5wMohZqfe3Zp3",
+      "fields": {
+        "Race Name": "Фестиваль ВЕЛО-РАЙ",
+        "Date": "18–19 апреля",
+        "Discipline": [
+          "recgVqFXMeNHNdzsw"
+        ],
+        "Location": [
+          "recIFpNQI9EkkiZz9",
+          "recOA71eXBTHTeTWA"
+        ],
+        "Registration Link": "https://orgeo.ru/event/veloray2026"
+      }
+    },
+    {
+      "id": "reczdiLFAvdCZhI80",
+      "fields": {
+        "Race Name": "Мангазея ТРИ ГОРЫ (осень)",
+        "Date": "18–20 сентября",
+        "Discipline": [
+          "recLBnRV6gERgV8cm"
+        ],
+        "Location": [
+          "recQbiBRfUQMuyNIe",
+          "rec946H2hov1vMhrf"
+        ],
+        "Registration Link": "https://events.topliga.ru/event/3mountains26/"
+      }
+    }
+  ]
+}
