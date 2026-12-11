@@ -5,4 +5,4 @@ User-agent: Yandex
 Allow: /
 Crawl-delay: 1
 
-Sitemap: https://raceday-russia.ru/sitemap.xml
+Sitemap: https://www.raceday-russia.ru/sitemap.xml

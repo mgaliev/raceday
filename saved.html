@@ -19,13 +19,13 @@
   <meta name="description" content="Мои сохранённые велогонки на 2026 год — персональный календарь стартов.">
   <meta property="og:title" content="Мой сезон — RaceDay">
   <meta property="og:description" content="Персональный календарь любительских велогонок России 2026.">
-  <meta property="og:url" content="https://raceday-russia.ru/saved.html">
+  <meta property="og:url" content="https://www.raceday-russia.ru/saved.html">
   <meta property="og:type" content="website">
   <meta name="robots" content="noindex, nofollow">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800&family=Barlow:wght@400;500;600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 
   <style>
@@ -748,7 +748,7 @@
   function inviteFriend(btn, key) {
     const id = inviteMap[key];
     if (!id) return;
-    const url = 'https://raceday-russia.ru/?race=' + id + '&utm_source=share&utm_medium=invite&utm_campaign=friend';
+    const url = 'https://www.raceday-russia.ru/?race=' + id + '&utm_source=share&utm_medium=invite&utm_campaign=friend';
     ym(107730862, 'reachGoal', 'invite_friend_click');
     const orig = btn.textContent;
     if (navigator.clipboard && navigator.clipboard.writeText) {
