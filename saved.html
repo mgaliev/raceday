@@ -646,8 +646,6 @@
 
   <script>
   // ── Constants ─────────────────────────────────────────────────
-  const AIRTABLE_TOKEN = 'patAljGLbreWlHUVA.f5816ce1d7b4e0de450f040b88df2e16a817fe82e966555006c02115f8256ffd';
-  const AIRTABLE_BASE  = 'app2Ho3VmHJhOW63x';
 
   // ── Utils ─────────────────────────────────────────────────────
   function esc(s) {
@@ -672,21 +670,6 @@
   }
 
   // ── Airtable ──────────────────────────────────────────────────
-  async function fetchAll(table) {
-    const base = `https://api.airtable.com/v0/${AIRTABLE_BASE}/${encodeURIComponent(table)}`;
-    const hdr  = { Authorization: `Bearer ${AIRTABLE_TOKEN}` };
-    let records = [], offset = null;
-    do {
-      const p = new URLSearchParams({ pageSize: '100' });
-      if (offset) p.set('offset', offset);
-      const res = await fetch(`${base}?${p}`, { headers: hdr });
-      if (!res.ok) throw new Error(`${table}: ${res.status}`);
-      const d = await res.json();
-      records = records.concat(d.records);
-      offset = d.offset || null;
-    } while (offset);
-    return records;
-  }
 
   // ── Lookup maps ───────────────────────────────────────────────
   let disciplineMap = {}, locationMap = {}, allRaces = [];
@@ -1003,9 +986,9 @@
     if (currentMode === 'empty') { showState('empty'); updateSeasonCount(); return; }
 
     try {
-      const [disc, locs, races] = await Promise.all([
-        fetchAll('Disciplines'), fetchAll('Locations'), fetchAll('Races')
-      ]);
+      const response = await fetch('calendar.json');
+      if (!response.ok) throw new Error('Не удалось загрузить календарь');
+      const { Disciplines: disc, Locations: locs, Races: races } = await response.json();
       disc.forEach(r  => { disciplineMap[r.id] = r.fields['Discipline Name'] || ''; });
       locs.forEach(r  => { locationMap[r.id]   = r.fields['City'] || r.fields['Location Name'] || ''; });
       allRaces = races;
