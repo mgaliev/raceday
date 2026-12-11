@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RaceDay — Прототип ритма сезона</title>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --accent: #0057FF;
+      --text: #0d0d0d;
+      --text-2: #555;
+      --text-3: #767676;
+      --bg-2: #f7f8fc;
+      --border: #e8e8ec;
+      --radius: 10px;
+    }
+
+    body {
+      font-family: 'Barlow', -apple-system, sans-serif;
+      background: #eef0f5;
+      color: var(--text);
+      padding: 40px 24px 80px;
+    }
+
+    /* ── Page header ── */
+    .page-title {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 1.75rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 4px;
+    }
+    .page-sub {
+      font-size: 0.825rem;
+      color: var(--text-3);
+      margin-bottom: 56px;
+    }
+
+    /* ── Variant block ── */
+    .variant { margin-bottom: 72px; }
+    .variant-tag {
+      display: inline-block;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 0.62rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      background: var(--accent);
+      color: #fff;
+      border-radius: 4px;
+      padding: 2px 8px;
+      margin-bottom: 8px;
+    }
+    .variant-title {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 1.3rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+    .variant-desc {
+      font-size: 0.8rem;
+      color: var(--text-3);
+      line-height: 1.55;
+      max-width: 520px;
+      margin-bottom: 20px;
+    }
+
+    /* ── Preview frames ── */
+    .previews {
+      display: flex;
+      gap: 28px;
+      flex-wrap: wrap;
+      align-items: flex-start;
+    }
+    .preview-wrap { display: flex; flex-direction: column; gap: 8px; }
+    .preview-label {
+      font-size: 0.62rem;
+      font-weight: 700;
+      color: var(--text-3);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+    .phone-frame {
+      width: 375px;
+      max-height: 620px;
+      overflow-y: auto;
+      background: #fff;
+      border-radius: 16px;
+      border: 1.5px solid #d1d5db;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.13);
+      padding: 18px 16px;
+    }
+    .desktop-frame {
+      width: 660px;
+      max-height: 480px;
+      overflow-y: auto;
+      background: #fff;
+      border-radius: 12px;
+      border: 1.5px solid #d1d5db;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.10);
+      padding: 20px 24px;
+    }
+
+    /* ── Shared ── */
+    .s-title {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    .cat { font-size: 0.55rem; font-weight: 600; padding: 1px 5px; border-radius: 3px; white-space: nowrap; line-height: 1.5; }
+    .cat-mtb  { background: #fff7ed; color: #c2410c; }
+    .cat-gf   { background: #dbeafe; color: #1d4ed8; }
+    .cat-grev { background: #dcfce7; color: #15803d; }
+    .cat-shos { background: #eff6ff; color: #1d4ed8; }
+    .cat-krit { background: #f5f5f5; color: #555; }
+
+    .divider { border: none; border-top: 2px solid #d9dce6; margin: 20px 0 60px; }
+
+    /* ════════════════════════════════════
+       ВАРИАНТ А — Текущая сетка
+    ════════════════════════════════════ */
+    .grid-a { display: grid; gap: 8px; }
+    .grid-a.mob { grid-template-columns: repeat(2, 1fr); }
+    .grid-a.dsk { grid-template-columns: repeat(4, 1fr); }
+
+    .ca {
+      border-radius: 8px;
+      padding: 8px 8px 6px;
+    }
+    .ca.on  { background: #fff; border: 1.5px solid #c7d2fe; }
+    .ca.off { background: #fafafa; border: 1.5px dashed #e5e7eb; opacity: 0.5; min-height: 46px; }
+
+    .ca-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 5px; }
+    .ca-abbr {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 0.58rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+    }
+    .ca.on  .ca-abbr { color: var(--accent); }
+    .ca.off .ca-abbr { color: #9ca3af; }
+    .ca-badge {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 0.55rem; font-weight: 700;
+      background: var(--accent); color: #fff;
+      border-radius: 20px; padding: 1px 5px;
+    }
+    .ca-race { border-top: 1px solid #f0f0f5; padding: 4px 0; }
+    .ca-name {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 0.65rem; font-weight: 600; color: var(--text);
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis; line-height: 1.3;
+    }
+    .ca-row { display: flex; align-items: center; justify-content: space-between; margin-top: 2px; gap: 3px; }
+    .ca-date { font-size: 0.52rem; color: var(--text-3); white-space: nowrap; }
+    .btn-a {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 0.5rem; font-weight: 700; text-transform: uppercase;
+      background: #F97316; color: #fff; border: none;
+      border-radius: 3px; padding: 2px 5px; cursor: pointer; flex-shrink: 0;
+    }
+
+    /* ════════════════════════════════════
+       ВАРИАНТ Б — Полосы месяцев
+    ════════════════════════════════════ */
+    .strips { display: flex; flex-direction: column; gap: 5px; }
+    .strips.dsk { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+
+    .strip { border-radius: 8px; overflow: hidden; }
+    .strip.on  { background: #fff; border: 1.5px solid #c7d2fe; }
+    .strip.off { background: #fafafa; border: 1px solid #f0f0f4; opacity: 0.55; }
+
+    .strip-head {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 7px 10px;
+    }
+    .strip.on .strip-head { border-bottom: 1px solid #eef2ff; }
+    .strip-month {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 0.72rem; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase;
+    }
+    .strip.on  .strip-month { color: var(--accent); }
+    .strip.off .strip-month { color: #9ca3af; }
+    .strip-cnt {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 0.58rem; font-weight: 700;
+      background: var(--accent); color: #fff;
+      border-radius: 20px; padding: 1px 6px;
+    }
+    .strip-races { padding: 2px 0; }
+    .strip-race {
+      display: flex; align-items: center; gap: 8px;
+      padding: 5px 10px;
+      border-top: 1px solid #f5f5f8;
+    }
+    .strip-race:first-child { border-top: none; }
+    .strip-ri { flex: 1; min-width: 0; }
+    .strip-rname {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 0.75rem; font-weight: 600; color: var(--text);
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .strip-rmeta { display: flex; align-items: center; gap: 4px; margin-top: 2px; }
+    .strip-date { font-size: 0.58rem; color: var(--text-3); }
+    .btn-b {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 0.58rem; font-weight: 700; text-transform: uppercase;
+      background: #F97316; color: #fff; border: none;
+      border-radius: 4px; padding: 3px 7px; cursor: pointer; flex-shrink: 0;
+    }
+
+    /* ════════════════════════════════════
+       ВАРИАНТ В — Горизонтальный скролл
+    ════════════════════════════════════ */
+    .hscroll {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      margin: 0 -16px;
+      padding: 0 16px 8px;
+      scrollbar-width: none;
+    }
+    .hscroll::-webkit-scrollbar { display: none; }
+    .htrack { display: flex; gap: 5px; width: max-content; }
+
+    .chip {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 0.65rem; font-weight: 700;
+      text-transform: uppercase; letter-spacing: 0.06em;
+      padding: 5px 10px; border-radius: 20px;
+      border: 1.5px solid var(--border);
+      background: #fff; color: var(--text-3);
+      white-space: nowrap; cursor: pointer;
+    }
+    .chip.has { border-color: #c7d2fe; color: var(--accent); }
+    .chip.sel { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .chip-dot {
+      display: inline-block; width: 5px; height: 5px;
+      background: #F97316; border-radius: 50%;
+      vertical-align: middle; margin-left: 3px; margin-bottom: 1px;
+    }
+
+    .c-list { margin-top: 14px; }
+    .c-month-label {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 0.65rem; font-weight: 700; letter-spacing: 0.09em;
+      text-transform: uppercase; color: var(--accent);
+      margin-bottom: 8px;
+    }
+    .c-card {
+      display: flex; align-items: flex-start; gap: 10px;
+      padding: 10px 12px;
+      border: 1px solid var(--border); border-radius: 8px;
+      background: #fff; margin-bottom: 6px;
+    }
+    .c-card-body { flex: 1; min-width: 0; }
+    .c-card-name {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 0.875rem; font-weight: 700; color: var(--text);
+      margin-bottom: 3px; line-height: 1.2;
+    }
+    .c-card-meta { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+    .c-date { font-size: 0.62rem; color: var(--text-3); }
+    .btn-c {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 0.62rem; font-weight: 700; text-transform: uppercase;
+      background: #F97316; color: #fff; border: none;
+      border-radius: 4px; padding: 4px 8px; cursor: pointer; flex-shrink: 0;
+    }
+
+    /* Desktop В — sidebar nav */
+    .c-dsk { display: grid; grid-template-columns: 180px 1fr; gap: 16px; }
+    .c-nav { display: flex; flex-direction: column; gap: 2px; }
+    .c-nav-btn {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 0.7rem; font-weight: 700; letter-spacing: 0.06em;
+      text-transform: uppercase; text-align: left;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 6px 10px; border-radius: 6px; border: none;
+      cursor: pointer; background: transparent; color: var(--text-3);
+      transition: background 0.12s;
+    }
+    .c-nav-btn.has { color: var(--text-2); }
+    .c-nav-btn.sel { background: #eff6ff; color: var(--accent); }
+    .c-nav-cnt {
+      font-size: 0.58rem; font-weight: 700;
+      background: var(--accent); color: #fff;
+      border-radius: 20px; padding: 1px 5px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="page-title">Прототип — Ритм сезона</div>
+<p class="page-sub">3 варианта layout. Данные хардкоженные. Открой в браузере и сравни.</p>
+
+<!-- ══════════════════════════════════════════════════
+     ВАРИАНТ А — Текущая сетка
+══════════════════════════════════════════════════ -->
+<div class="variant">
+  <div class="variant-tag">Вариант А — текущий</div>
+  <div class="variant-title">Сетка 12 месяцев</div>
+  <div class="variant-desc">4 колонки на десктопе, 2 на мобиле. Пустые месяцы видны как пространство. Проблема: на мобиле ячейки тесные, текст обрезается.</div>
+
+  <div class="previews">
+    <div class="preview-wrap">
+      <div class="preview-label">Мобайл · 375px</div>
+      <div class="phone-frame">
+        <div class="s-title">Ритм сезона</div>
+        <div class="grid-a mob">
+          <div class="ca off"><div class="ca-head"><span class="ca-abbr">ЯНВ</span></div></div>
+          <div class="ca off"><div class="ca-head"><span class="ca-abbr">ФЕВ</span></div></div>
+          <div class="ca on">
+            <div class="ca-head"><span class="ca-abbr">МАР</span><span class="ca-badge">2</span></div>
+            <div class="ca-race"><div class="ca-name">Gran Fondo Март</div><div class="ca-row"><span class="ca-date">1–31 мар</span><span class="cat cat-gf">Гран Фондо</span><button class="btn-a">ЕДУ→</button></div></div>
+            <div class="ca-race"><div class="ca-name">Велодвиж «Бешеное Колесо»</div><div class="ca-row"><span class="ca-date">1–31 мар</span><span class="cat cat-mtb">МТВ</span><button class="btn-a">ЕДУ→</button></div></div>
+          </div>
+          <div class="ca off"><div class="ca-head"><span class="ca-abbr">АПР</span></div></div>
+          <div class="ca on">
+            <div class="ca-head"><span class="ca-abbr">МАЙ</span><span class="ca-badge">3</span></div>
+            <div class="ca-race"><div class="ca-name">СТ Ромашково</div><div class="ca-row"><span class="ca-date">24 мая</span><span class="cat cat-mtb">МТВ</span><button class="btn-a">ЕДУ→</button></div></div>
+            <div class="ca-race"><div class="ca-name">День города (Критериум)</div><div class="ca-row"><span class="ca-date">24 мая</span><span class="cat cat-krit">Критер.</span><button class="btn-a">ЕДУ→</button></div></div>
+            <div class="ca-race"><div class="ca-name">Фестиваль Нелюбина</div><div class="ca-row"><span class="ca-date">29–31 мая</span><span class="cat cat-shos">Шоссе</span><button class="btn-a">ЕДУ→</button></div></div>
+          </div>
+          <div class="ca on">
+            <div class="ca-head"><span class="ca-abbr">ИЮН</span><span class="ca-badge">2</span></div>
+            <div class="ca-race"><div class="ca-name">ГАБО Веломарафон</div><div class="ca-row"><span class="ca-date">8 июн</span><span class="cat cat-mtb">МТВ ХСО</span><button class="btn-a">ЕДУ→</button></div></div>
+            <div class="ca-race"><div class="ca-name">Веломарафон «Красспорт»</div><div class="ca-row"><span class="ca-date">8 июн</span><span class="cat cat-grev">Гревел</span><button class="btn-a">ЕДУ→</button></div></div>
+          </div>
+          <div class="ca off"><div class="ca-head"><span class="ca-abbr">ИЮЛ</span></div></div>
+          <div class="ca off"><div class="ca-head"><span class="ca-abbr">АВГ</span></div></div>
+          <div class="ca off"><div class="ca-head"><span class="ca-abbr">СЕН</span></div></div>
+          <div class="ca off"><div class="ca-head"><span class="ca-abbr">ОКТ</span></div></div>
+          <div class="ca off"><div class="ca-head"><span class="ca-abbr">НОЯ</span></div></div>
+          <div class="ca off"><div class="ca-head"><span class="ca-abbr">ДЕК</span></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="preview-wrap">
+      <div class="preview-label">Десктоп · 4 колонки</div>
+      <div class="desktop-frame">
+        <div class="s-title">Ритм сезона</div>
+        <div class="grid-a dsk">
+          <div class="ca off"><div class="ca-head"><span class="ca-abbr">ЯНВ</span></div></div>
+          <div class="ca off"><div class="ca-head"><span class="ca-abbr">ФЕВ</span></div></div>
+          <div class="ca on">
+            <div class="ca-head"><span class="ca-abbr">МАР</span><span class="ca-badge">2</span></div>
+            <div class="ca-race"><div class="ca-name">Gran Fondo Март</div><div class="ca-row"><span class="ca-date">1–31 марта</span><span class="cat cat-gf">Гран Фондо</span><button class="btn-a">ЕДУ→</button></div></div>
+            <div class="ca-race"><div class="ca-name">Велодвиж «Бешеное Колесо»</div><div class="ca-row"><span class="ca-date">1–31 марта</span><span class="cat cat-mtb">МТВ</span><button class="btn-a">ЕДУ→</button></div></div>
+          </div>
+          <div class="ca off"><div class="ca-head"><span class="ca-abbr">АПР</span></div></div>
+          <div class="ca on">
+            <div class="ca-head"><span class="ca-abbr">МАЙ</span><span class="ca-badge">3</span></div>
+            <div class="ca-race"><div class="ca-name">СТ Ромашково</div><div class="ca-row"><span class="ca-date">24 мая</span><span class="cat cat-mtb">МТВ</span><button class="btn-a">ЕДУ→</button></div></div>
+            <div class="ca-race"><div class="ca-name">День города (Критериум)</div><div class="ca-row"><span class="ca-date">24 мая</span><span class="cat cat-krit">Критериум</span><button class="btn-a">ЕДУ→</button></div></div>
+            <div class="ca-race"><div class="ca-name">Фестиваль велоспорта Нелюбина</div><div class="ca-row"><span class="ca-date">29–31 мая</span><span class="cat cat-shos">Шоссе</span><button class="btn-a">ЕДУ→</button></div></div>
+          </div>
+          <div class="ca on">
+            <div class="ca-head"><span class="ca-abbr">ИЮН</span><span class="ca-badge">2</span></div>
+            <div class="ca-race"><div class="ca-name">ГАБО Веломарафон</div><div class="ca-row"><span class="ca-date">8 июня</span><span class="cat cat-mtb">МТВ ХСО</span><button class="btn-a">ЕДУ→</button></div></div>
+            <div class="ca-race"><div class="ca-name">Веломарафон «Красспорт»</div><div class="ca-row"><span class="ca-date">8 июня</span><span class="cat cat-grev">Гревел</span><button class="btn-a">ЕДУ→</button></div></div>
+          </div>
+          <div class="ca off"><div class="ca-head"><span class="ca-abbr">ИЮЛ</span></div></div>
+          <div class="ca off"><div class="ca-head"><span class="ca-abbr">АВГ</span></div></div>
+          <div class="ca off"><div class="ca-head"><span class="ca-abbr">СЕН</span></div></div>
+          <div class="ca off"><div class="ca-head"><span class="ca-abbr">ОКТ</span></div></div>
+          <div class="ca off"><div class="ca-head"><span class="ca-abbr">НОЯ</span></div></div>
+          <div class="ca off"><div class="ca-head"><span class="ca-abbr">ДЕК</span></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<hr class="divider">
+
+<!-- ══════════════════════════════════════════════════
+     ВАРИАНТ Б — Полосы месяцев
+══════════════════════════════════════════════════ -->
+<div class="variant">
+  <div class="variant-tag">Вариант Б</div>
+  <div class="variant-title">Полосы месяцев</div>
+  <div class="variant-desc">Активный месяц — полноширокая карточка со списком гонок. Пустой — тонкая серая полоса. На мобиле в столбик, на десктопе 2 колонки. Читается намного лучше на узком экране.</div>
+
+  <div class="previews">
+    <div class="preview-wrap">
+      <div class="preview-label">Мобайл · 375px</div>
+      <div class="phone-frame">
+        <div class="s-title">Ритм сезона</div>
+        <div class="strips">
+          <div class="strip off"><div class="strip-head"><span class="strip-month">Январь</span></div></div>
+          <div class="strip off"><div class="strip-head"><span class="strip-month">Февраль</span></div></div>
+          <div class="strip on">
+            <div class="strip-head"><span class="strip-month">Март</span><span class="strip-cnt">2</span></div>
+            <div class="strip-races">
+              <div class="strip-race"><div class="strip-ri"><div class="strip-rname">Gran Fondo Март груп.</div><div class="strip-rmeta"><span class="cat cat-gf">Гран Фондо</span><span class="strip-date">1–31 марта</span></div></div><button class="btn-b">ЕДУ→</button></div>
+              <div class="strip-race"><div class="strip-ri"><div class="strip-rname">Велодвиж «Бешеное Колесо» (1 этап)</div><div class="strip-rmeta"><span class="cat cat-mtb">МТВ</span><span class="strip-date">1–31 марта</span></div></div><button class="btn-b">ЕДУ→</button></div>
+            </div>
+          </div>
+          <div class="strip off"><div class="strip-head"><span class="strip-month">Апрель</span></div></div>
+          <div class="strip on">
+            <div class="strip-head"><span class="strip-month">Май</span><span class="strip-cnt">3</span></div>
+            <div class="strip-races">
+              <div class="strip-race"><div class="strip-ri"><div class="strip-rname">СТ Ромашково</div><div class="strip-rmeta"><span class="cat cat-mtb">МТВ</span><span class="strip-date">24 мая · Красногорск</span></div></div><button class="btn-b">ЕДУ→</button></div>
+              <div class="strip-race"><div class="strip-ri"><div class="strip-rname">День города (Критериум)</div><div class="strip-rmeta"><span class="cat cat-krit">Критериум</span><span class="strip-date">24 мая · Санкт-Петербург</span></div></div><button class="btn-b">ЕДУ→</button></div>
+              <div class="strip-race"><div class="strip-ri"><div class="strip-rname">Фестиваль велоспорта Нелюбина</div><div class="strip-rmeta"><span class="cat cat-shos">Шоссе</span><span class="strip-date">29–31 мая · Нелюбино</span></div></div><button class="btn-b">ЕДУ→</button></div>
+            </div>
+          </div>
+          <div class="strip on">
+            <div class="strip-head"><span class="strip-month">Июнь</span><span class="strip-cnt">2</span></div>
+            <div class="strip-races">
+              <div class="strip-race"><div class="strip-ri"><div class="strip-rname">ГАБО Веломарафон</div><div class="strip-rmeta"><span class="cat cat-mtb">МТВ ХСО</span><span class="strip-date">8 июня</span></div></div><button class="btn-b">ЕДУ→</button></div>
+              <div class="strip-race"><div class="strip-ri"><div class="strip-rname">Веломарафон «Красспорт»</div><div class="strip-rmeta"><span class="cat cat-grev">Гревел</span><span class="strip-date">8 июня</span></div></div><button class="btn-b">ЕДУ→</button></div>
+            </div>
+          </div>
+          <div class="strip off"><div class="strip-head"><span class="strip-month">Июль</span></div></div>
+          <div class="strip off"><div class="strip-head"><span class="strip-month">Август</span></div></div>
+          <div class="strip off"><div class="strip-head"><span class="strip-month">Сентябрь</span></div></div>
+          <div class="strip off"><div class="strip-head"><span class="strip-month">Октябрь</span></div></div>
+          <div class="strip off"><div class="strip-head"><span class="strip-month">Ноябрь</span></div></div>
+          <div class="strip off"><div class="strip-head"><span class="strip-month">Декабрь</span></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="preview-wrap">
+      <div class="preview-label">Десктоп · 2 колонки</div>
+      <div class="desktop-frame">
+        <div class="s-title">Ритм сезона</div>
+        <div class="strips dsk">
+          <div class="strip off"><div class="strip-head"><span class="strip-month">Январь</span></div></div>
+          <div class="strip off"><div class="strip-head"><span class="strip-month">Февраль</span></div></div>
+          <div class="strip on">
+            <div class="strip-head"><span class="strip-month">Март</span><span class="strip-cnt">2</span></div>
+            <div class="strip-races">
+              <div class="strip-race"><div class="strip-ri"><div class="strip-rname">Gran Fondo Март</div><div class="strip-rmeta"><span class="cat cat-gf">Гран Фондо</span><span class="strip-date">1–31 марта</span></div></div><button class="btn-b">ЕДУ→</button></div>
+              <div class="strip-race"><div class="strip-ri"><div class="strip-rname">Велодвиж «Бешеное Колесо»</div><div class="strip-rmeta"><span class="cat cat-mtb">МТВ</span><span class="strip-date">1–31 марта</span></div></div><button class="btn-b">ЕДУ→</button></div>
+            </div>
+          </div>
+          <div class="strip off"><div class="strip-head"><span class="strip-month">Апрель</span></div></div>
+          <div class="strip on">
+            <div class="strip-head"><span class="strip-month">Май</span><span class="strip-cnt">3</span></div>
+            <div class="strip-races">
+              <div class="strip-race"><div class="strip-ri"><div class="strip-rname">СТ Ромашково</div><div class="strip-rmeta"><span class="cat cat-mtb">МТВ</span><span class="strip-date">24 мая</span></div></div><button class="btn-b">ЕДУ→</button></div>
+              <div class="strip-race"><div class="strip-ri"><div class="strip-rname">День города (Критериум)</div><div class="strip-rmeta"><span class="cat cat-krit">Критериум</span><span class="strip-date">24 мая</span></div></div><button class="btn-b">ЕДУ→</button></div>
+              <div class="strip-race"><div class="strip-ri"><div class="strip-rname">Фестиваль велоспорта Нелюбина</div><div class="strip-rmeta"><span class="cat cat-shos">Шоссе</span><span class="strip-date">29–31 мая</span></div></div><button class="btn-b">ЕДУ→</button></div>
+            </div>
+          </div>
+          <div class="strip on">
+            <div class="strip-head"><span class="strip-month">Июнь</span><span class="strip-cnt">2</span></div>
+            <div class="strip-races">
+              <div class="strip-race"><div class="strip-ri"><div class="strip-rname">ГАБО Веломарафон</div><div class="strip-rmeta"><span class="cat cat-mtb">МТВ ХСО</span><span class="strip-date">8 июня</span></div></div><button class="btn-b">ЕДУ→</button></div>
+              <div class="strip-race"><div class="strip-ri"><div class="strip-rname">Веломарафон «Красспорт»</div><div class="strip-rmeta"><span class="cat cat-grev">Гревел</span><span class="strip-date">8 июня</span></div></div><button class="btn-b">ЕДУ→</button></div>
+            </div>
+          </div>
+          <div class="strip off"><div class="strip-head"><span class="strip-month">Июль</span></div></div>
+          <div class="strip off"><div class="strip-head"><span class="strip-month">Август</span></div></div>
+          <div class="strip off"><div class="strip-head"><span class="strip-month">Сентябрь</span></div></div>
+          <div class="strip off"><div class="strip-head"><span class="strip-month">Октябрь</span></div></div>
+          <div class="strip off"><div class="strip-head"><span class="strip-month">Ноябрь</span></div></div>
+          <div class="strip off"><div class="strip-head"><span class="strip-month">Декабрь</span></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<hr class="divider">
+
+<!-- ══════════════════════════════════════════════════
+     ВАРИАНТ В — Горизонтальный скролл + список
+══════════════════════════════════════════════════ -->
+<div class="variant">
+  <div class="variant-tag">Вариант В</div>
+  <div class="variant-title">Месяц-селектор + список</div>
+  <div class="variant-desc">Скролл-строка из 12 чипов месяцев вверху. Оранжевая точка = есть гонки. Ниже — полные карточки выбранного месяца. На десктопе боковая навигация. Работает одинаково хорошо на любом экране.</div>
+
+  <div class="previews">
+    <div class="preview-wrap">
+      <div class="preview-label">Мобайл · 375px</div>
+      <div class="phone-frame">
+        <div class="s-title">Ритм сезона</div>
+        <div class="hscroll">
+          <div class="htrack">
+            <div class="chip">ЯНВ</div>
+            <div class="chip">ФЕВ</div>
+            <div class="chip has">МАР<span class="chip-dot"></span></div>
+            <div class="chip">АПР</div>
+            <div class="chip has sel">МАЙ<span class="chip-dot"></span></div>
+            <div class="chip has">ИЮН<span class="chip-dot"></span></div>
+            <div class="chip">ИЮЛ</div>
+            <div class="chip">АВГ</div>
+            <div class="chip">СЕН</div>
+            <div class="chip">ОКТ</div>
+            <div class="chip">НОЯ</div>
+            <div class="chip">ДЕК</div>
+          </div>
+        </div>
+        <div class="c-list">
+          <div class="c-month-label">Май · 3 гонки</div>
+          <div class="c-card">
+            <div class="c-card-body"><div class="c-card-name">СТ Ромашково</div><div class="c-card-meta"><span class="cat cat-mtb">МТВ</span><span class="c-date">24 мая · Красногорск</span></div></div>
+            <button class="btn-c">ЕДУ→</button>
+          </div>
+          <div class="c-card">
+            <div class="c-card-body"><div class="c-card-name">День города (Критериум)</div><div class="c-card-meta"><span class="cat cat-krit">Критериум</span><span class="c-date">24 мая · Санкт-Петербург</span></div></div>
+            <button class="btn-c">ЕДУ→</button>
+          </div>
+          <div class="c-card">
+            <div class="c-card-body"><div class="c-card-name">Фестиваль велоспорта Нелюбина</div><div class="c-card-meta"><span class="cat cat-shos">Шоссе</span><span class="c-date">29–31 мая · Нелюбино</span></div></div>
+            <button class="btn-c">ЕДУ→</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="preview-wrap">
+      <div class="preview-label">Десктоп · боковая навигация</div>
+      <div class="desktop-frame">
+        <div class="s-title" style="margin-bottom:16px">Ритм сезона</div>
+        <div class="c-dsk">
+          <div class="c-nav">
+            <button class="c-nav-btn">Январь</button>
+            <button class="c-nav-btn">Февраль</button>
+            <button class="c-nav-btn has">Март <span class="c-nav-cnt">2</span></button>
+            <button class="c-nav-btn">Апрель</button>
+            <button class="c-nav-btn has sel">Май <span class="c-nav-cnt">3</span></button>
+            <button class="c-nav-btn has">Июнь <span class="c-nav-cnt">2</span></button>
+            <button class="c-nav-btn">Июль</button>
+            <button class="c-nav-btn">Август</button>
+            <button class="c-nav-btn">Сентябрь</button>
+            <button class="c-nav-btn">Октябрь</button>
+            <button class="c-nav-btn">Ноябрь</button>
+            <button class="c-nav-btn">Декабрь</button>
+          </div>
+          <div class="c-list" style="margin-top:0">
+            <div class="c-month-label" style="margin-top:0">Май · 3 гонки</div>
+            <div class="c-card"><div class="c-card-body"><div class="c-card-name">СТ Ромашково</div><div class="c-card-meta"><span class="cat cat-mtb">МТВ</span><span class="c-date">24 мая · Красногорск</span></div></div><button class="btn-c">ЕДУ→</button></div>
+            <div class="c-card"><div class="c-card-body"><div class="c-card-name">День города (Критериум)</div><div class="c-card-meta"><span class="cat cat-krit">Критериум</span><span class="c-date">24 мая · Санкт-Петербург</span></div></div><button class="btn-c">ЕДУ→</button></div>
+            <div class="c-card"><div class="c-card-body"><div class="c-card-name">Фестиваль велоспорта Нелюбина</div><div class="c-card-meta"><span class="cat cat-shos">Шоссе</span><span class="c-date">29–31 мая · Нелюбино</span></div></div><button class="btn-c">ЕДУ→</button></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
